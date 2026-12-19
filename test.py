@@ -1,5 +1,3 @@
-print("hello world")
-
 def quick_sort(arr):
     if len(arr) <= 1:
         return arr
@@ -17,3 +15,10 @@ def test_quick_sort():
     assert quick_sort([5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5]
     assert quick_sort([1, 2, 3, 4, 5]) == [1, 2, 3, 4, 5]
     assert quick_sort([3, -2, -1, 0]) == [-2, -1, 0, 3]
+
+def main():
+    test_quick_sort()
+    print("All tests passed.")
+
+if __name__ == "__main__":
+    main()
